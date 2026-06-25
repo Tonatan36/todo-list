@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    margin-bottom: 30px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    background: #1a1a2e;
+    border: 2px solid #00ffff;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+input::placeholder {
+    color: #555;
+}
+
+button {
+    padding: 12px 20px;
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background: #00ffff;
+    color: #0d0d0d;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    background: #1a1a2e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+}
+
+li.concluida {
+    opacity: 0.5;
+    border-color: #ff00ff;
+}
+
+li.concluida span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+li span {
+    cursor: pointer;
+    flex: 1;
+    font-size: 1rem;
+}
+
+.btn-deletar {
+    background: transparent;
+    border: none;
+    color: #ff4444;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0 5px;
+    transition: all 0.3s;
+}
+
+.btn-deletar:hover {
+    color: #ff0000;
+    box-shadow: none;
+    background: transparent;
+}
+
+#rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+#btnLimpar {
+    padding: 8px 15px;
+    font-size: 0.85rem;
+    border-color: #ff00ff;
+    color: #ff00ff;
+}
+
+#btnLimpar:hover {
+    background: #ff00ff;
+    color: #0d0d0d;
+    box-shadow: 0 0 15px #ff00ff;
+}
